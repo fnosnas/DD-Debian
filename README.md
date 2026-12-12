@@ -17,4 +17,4 @@ bash reinstall.sh debian 12 --username root --password '你的密码'
 reboot
 ```
 
-#github.com/bin456789/reinstall     去支持一下原作者
+# https://github.com/bin456789/reinstall    去支持一下原作者
