@@ -10,7 +10,7 @@ curl -sS -O https://raw.githubusercontent.com/fnosnas/DD-Debian/main/reinstall.s
 ```
 一键执行 DD 重装指令:
 ```
-bash reinstall.sh debian 12 --username root --password 'xxxxxxxxxx'
+bash reinstall.sh debian 12 --username root --password '你的密码'
 ```
 重启系统重装:
 ```
